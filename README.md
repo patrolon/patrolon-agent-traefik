@@ -125,3 +125,9 @@ Tests: `go test -race ./...`
 [GNU Affero General Public License v3.0 or later](LICENSE).
 
 Copyright (C) 2026 Orkun KARAKUŞ
+
+## 🏷️ Releasing
+
+Merge a pull request. When it changes what is shipped (`feat`, `fix`, `perf`,
+`refactor`, `revert` or a dependency update), CI releases the next patch version
+of the image and tags it.
