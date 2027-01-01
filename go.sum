@@ -1,0 +1,4 @@
+github.com/coder/websocket v1.8.17 h1:nA5x7JVYEZI8GU0EG97skw9fhLA7pmsODOSM8En1JdU=
+github.com/coder/websocket v1.8.17/go.mod h1:slZlZ2RCpBuY7SoXP2ua+STdhFHqyi8S9HbNrP06H18=
+github.com/patrolon/patrolon-protocol v0.0.3-0.20270101105022-5f6b85221ec2 h1:3ZbE/lwrWrQbomN2Zqb8lWYsLXlEDMngIVfmheX11aU=
+github.com/patrolon/patrolon-protocol v0.0.3-0.20270101105022-5f6b85221ec2/go.mod h1:XA9732mWM7OkPWT4B9grNEhlvFkGNTxX4jN8oKwOGFY=
